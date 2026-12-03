@@ -358,7 +358,7 @@ Paradigma produttori-consumatori con produttori e consumatori multipli: `multip_
 ---
 
 
-## Condition Variables e uso di file binari(08condVars)
+## Condition Variables e uso di file binari (07condVars)
 
 
 

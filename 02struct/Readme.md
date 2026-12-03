@@ -12,7 +12,7 @@ deve creare l'array di coppie `(2 2) (3 4) (7 0) (2 1)`, che ordinato per differ
 
 
 
-### Ordinamento di file (21/10/24)
+### Ordinamento di file (21/10/25)
 
 Scrivere un programma che legge dalla riga di comando un elenco di nomi di file e stampa 
 l'elenco di questi file ordinati per dimensione decrescente, 

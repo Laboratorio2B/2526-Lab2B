@@ -120,7 +120,7 @@ Si noti che per stampare i caratteri in ordine inverso potete 1. creare la strin
 
 ### Concatena stringhe (3/10/25)
 
-Scrivere un programma `concatena` che costruisce la stringa ottenuta concatenando tra loro le stringhe  passate sulla linea di comando. Ad esempio, scrivendo
+Scrivere un programma `concatena` che costruisce la stringa ottenuta concatenando tra loro le stringhe passate sulla linea di comando. Ad esempio, scrivendo
 ```
 concatena sole azzurro 123
 ```
@@ -131,7 +131,7 @@ Stringa concatenata: soleazzurro123
 In dettaglio il vostro programma deve 
 
 1. calcolare la lunghezza `lun` della stringa risultato, come somma delle lunghezze delle stringhe `argv[1]` ... `argv[argc-1]`
-2.  allocare con `malloc` un blocco di `lun+1` byte (il `+1` serve per il byte 0 finale)
+2. allocare con `malloc` un blocco di `lun+1` byte (il `+1` serve per il byte 0 finale)
 3. copiare i singoli caratteri dalle stringhe `argv[i]`  nella stringa appena allocata, seguiti dal terminatore 0
 4. stampare la stringa ottenuta e deallocarla
 
@@ -197,7 +197,7 @@ Scrivere una funzione
 ```
 void mergesort(char *a[], int n)
 ```
-ch dato un array `a[]` di  `n` stringhe le ordina in ordine di lunghezza crescente. *Suggerimento* si modifichi le funzioni mergesort/merge viste a lezione in `mergeSort.c`, osservando che c'è un'unica istruzione nella quale gli elementi di `a[]` vengono confrontati. Dato che vogliamo ordinare le stringhe per lunghezza, per confrontare `a[i]` e `c[j]`  il confronto deve essere fatto tra i valori `strlen(a[i])` e `strlen(c[j])`  
+che dato un array `a[]` di  `n` stringhe le ordina in ordine di lunghezza crescente. *Suggerimento* si modifichi le funzioni mergesort/merge viste a lezione in `mergeSort.c`, osservando che c'è un'unica istruzione nella quale gli elementi di `a[]` vengono confrontati. Dato che vogliamo ordinare le stringhe per lunghezza, per confrontare `a[i]` e `c[j]`  il confronto deve essere fatto tra i valori `strlen(a[i])` e `strlen(c[j])`  
 
 Scrivere poi un programma `ostringhe` che ordina per lunghezza crescente gli elementi di `argv` e stampa le stringhe ordinate sul terminale. Ad esempio, scrivendo
 ```

@@ -43,6 +43,12 @@ void capitale_distruggi(capitale *a)
   free(a);
 }
 
+// stampa sul file *f i campi della capitale *a
+void capitale_stampa(const capitale *a, FILE *f) {
+  fprintf(f,"%20s (%f,%f)\n",a->nome,a->lat,a->lon);
+}
+
+
 
 #if 0
 // Nota: questa parte di codice fino a #endif non viene compilata
@@ -71,11 +77,6 @@ b[0] = malloc(sizeof(capitale));
 b[0]->lat = 43.2;    // useremo questa;
 #endif
 
-
-// stampa sul file *f i campi della capitale *a
-void capitale_stampa(const capitale *a, FILE *f) {
-  fprintf(f,"%20s (%f,%f)\n",a->nome,a->lat,a->lon);
-}
 
 
 // legge un oggetto capitale dal file f

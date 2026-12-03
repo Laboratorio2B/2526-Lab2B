@@ -87,6 +87,7 @@ int main(int argc, char *argv[])
 
   // conversione intero -> stringa binaria
   // converte ogni bit di n nei caratteri '1' o '0'
+  // legge l'iesimo bit con maschera con un solo 1 in posizione i
   printf("argv[1] in 32 bit: ");
   for(int i=31;i>=0;i--) {
     int mask = 1<<i;
@@ -102,7 +103,8 @@ int main(int argc, char *argv[])
   n = 0;
   for(int i=0;i<strlen(argv[2]);i++) {
     if(argv[2][i]=='1') {
-      // se trovo un '1' vado a settare il bit ccrrispondente
+      // se trovo un '1' nella stringa vado a settare 
+      // il bit corrispondente in n
       int mask = 1 << ( strlen(argv[2])-i-1  );
       n = n | mask;
     }
